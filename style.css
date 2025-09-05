@@ -1,0 +1,65 @@
+*{
+    margin:0;
+    padding: 0;
+}
+
+h1{
+    color: red;
+    top: 50px;
+    text-align: center;
+    font-size: 50px;
+    font-weight: 900;
+    font-family: sans-serif;
+}
+
+.task{
+    border: 2px solid #00000000;
+    width:600px ;
+    height: 35px;
+    margin:20px auto;
+    padding: 15px;
+    padding-left:10px;
+    
+}
+
+#addBtn{
+    border-radius: 15px;
+    height: 30px;
+    width: 72px;
+    background-color: rgb(216, 143, 116);
+    color: white;
+    margin: 5px auto;
+}
+
+#addBtn:hover{
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.112);
+    font-weight: 30px;
+}
+
+input{
+    height: 20px;
+    width: 500px;
+    padding-right: 30px;
+    border-radius: 25px;
+    background-color: #0000000f;
+    margin-left: -20px;
+    padding: 10px;
+}
+.box{
+    border: 2px solid rgba(0, 0, 0, 0.203);
+    display: flex;
+    width: 600px;
+    height: 160px;
+    margin:20px auto;
+    padding: 15px;
+    border-radius: 25px;
+    background-color: azure;
+    margin-top: 0px;
+}
+
+.delete{
+    background-color: rgba(128, 0, 0, 0.389);
+    border-radius: 15px;
+    width: 60px;
+    margin: 5px;
+}
